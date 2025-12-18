@@ -1,0 +1,257 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background-color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: transparent;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(0px);         /* tidak ada blur */
+    transition: 
+        background 0.5s ease,
+        backdrop-filter 0.5s ease,
+        padding 0.4s ease,
+        box-shadow 0.4s ease;
+    box-shadow: none;
+}
+
+/* Navbar Ketika di-scroll */
+.navbar.scrolled {
+    background: white;     /* berubah jadi putih */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.navbar a, .logo {
+    transition: color 0.3s ease;
+}
+
+.navbar.scrolled a {
+    color: #333;
+}
+
+.navbar.scrolled a.active {
+    color: #fff;
+    background: #0055A4;
+}
+
+.navbar.scrolled .logo{
+  color: #0055A4;
+}
+
+.logo {
+    font-family: "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 1200px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+  .navbar ul {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+  .navbar ul {
+    gap: 12px;
+  }
+  .navbar a {
+    font-size: 0.85rem;
+  }
+  .logo {
+    font-size: 1.2rem;
+  }
+}
+
+.hero {
+  position: relative;
+  margin-top: 0px;
+  padding-top: 70px;
+  background-position: center center; 
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  height: 100vh; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+   opacity: 0;             /* awalnya tidak terlihat */
+    transform: translateY(30px); /* geser turun sedikit */
+
+    animation: fadeUp 1.5s ease-out forwards;
+    animation-delay: 0.5s; /* jeda sebelum muncul */
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(55%);
+}
+
+.hero-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4.5rem;
+}
+
+.hero-content p {
+  margin: 15px 0 25px;
+}
+
+.btn {
+  background: #0055A4;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: orangered;
+}
+
+.heros{
+  text-align: center;
+  padding: 80px 15%;
+  background-color: #f8f9fa;
+}
+
+.heros h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: 'Playfair', serif;
+}
+
+.underline {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(to right, #0056b3, #e63946);
+  margin: 10px auto 25px;
+  border-radius: 5px;
+}
+
+.heros p {
+  line-height: 1.7;
+  font-size: 16px;
+  color: #555;
+}
+
+.info-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 50px 10%;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+  color: #1c1c1c;
+  font-family: 'Playfair', serif;
+}
+
+.card p {
+  color: #777;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: white;
+  color: gray;
+  margin-top: 30px;
+}
+

@@ -1,0 +1,259 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 40px;
+    background: #fff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100vw;            
+    box-sizing: border-box;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-family: "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #0055A4;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.navbar a.active {
+    background: #0055A4;
+    color: white;
+}
+
+.navbar a:hover {
+    background: #0055A4;
+    color: white;
+}
+
+@media (max-width: 1200px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+  .navbar ul {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+  .navbar ul {
+    gap: 12px;
+  }
+  .navbar a {
+    font-size: 0.85rem;
+  }
+  .logo {
+    font-size: 1.2rem;
+  }
+}
+
+.hero {
+    background-image: url('Image/touris.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 380px;
+    position: relative;
+    font-family: 'Playfair Dispay', serif;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 22px;
+}
+
+.intro {
+    margin-top: 50px;     
+    text-align: center;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;
+}
+
+.destinations {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.destinations-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.destination-card {
+  width: 85%;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.destination-card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.destination-card:hover h3{
+  color: #1a4fb8; 
+  transition: 0.3s;
+}
+
+.image-box {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+.content {
+  padding: 25px;
+  text-align: left;
+}
+
+.content h3 {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: 'Playfair', serif;
+}
+
+.content p {
+  opacity: 0.8;
+  margin-bottom: 15px;
+}
+
+.trip-form {
+  background: #f5f7fb;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.trip-form h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.trip-form p {
+  opacity: 0.7;
+  margin-bottom: 40px;
+}
+
+.trip-form form {
+  max-width: 700px;
+  margin: auto;
+}
+
+.form-group {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.trip-form input,
+.trip-form select,
+.trip-form textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.trip-form textarea {
+  resize: none;
+  height: 120px;
+  margin: 20px 0;
+}
+
+.trip-form button {
+  background: #1a4fb8;
+  color: white;
+  padding: 14px 40px;
+  border-radius: 50px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.trip-form button:hover {
+  background: orange;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    color: #777;
+}

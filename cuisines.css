@@ -1,0 +1,246 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 40px;
+    background: #fff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100vw;            
+    box-sizing: border-box;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-family: "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #0055A4;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.navbar a.active {
+    background: #0055A4;
+    color: white;
+}
+
+.navbar a:hover {
+    background: #0055A4;
+    color: white;
+}
+
+@media (max-width: 1200px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+  .navbar ul {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+  .navbar ul {
+    gap: 12px;
+  }
+  .navbar a {
+    font-size: 0.85rem;
+  }
+  .logo {
+    font-size: 1.2rem;
+  }
+}
+
+
+.hero {
+    background-image: url('Image/kuliner.webp');
+    background-size: cover;
+    background-position: center;
+    height: 380px;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-family: 'Playfair', serif;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 25px;
+}
+
+.intro {
+    margin-top: 50px;     
+    text-align: center;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;
+}
+
+.info-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 50px 5%;
+  flex-wrap: wrap;
+}
+
+.info-cards h1 {
+     font-size: 45px;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 40px;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+  color: #1c1c1c;
+   font-family: 'Playfair', serif;
+}
+
+.card p {
+    color: #777;
+}
+
+.dishes-section {
+    text-align: center;
+    padding: 60px 40px;
+}
+
+.dishes-section h1 {
+    font-size: 42px;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 50px;
+}
+
+.dish-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.dish-card {
+    background: white;
+    width: 250px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dish-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 12px;
+}
+
+.category {
+    display: block;
+    text-align: left;
+    margin: 18px 18px 6px;
+    font-size: 12px;
+    color: #2763e0;
+    font-weight: 600;
+}
+
+.dish-card h3 {
+    text-align: left;
+    margin: 0 18px 6px;
+    font-family: 'Playfair Display', serif;
+}
+
+.dish-card p {
+    font-size: 13px;
+    text-align: left;
+    margin: 0 18px 20px;
+    color: #555;
+}
+
+.dish-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    color: #777;
+}
